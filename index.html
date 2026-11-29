@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hyrox Studio em Campinas | LifeFit</title>
+<meta name="description" content="O esporte que mais cresce no mundo chegou. Oito estações oficiais, coach especializado e academia inclusa. As 100 primeiras vagas travam o preço de Fundador.">
+<meta name="theme-color" content="#13110E">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hyrox Studio em Campinas | LifeFit">
+<meta property="og:description" content="Oito estações oficiais, coach especializado e academia inclusa. 100 vagas de Fundador com preço travado.">
+<meta property="og:image" content="assets/img/1_Hyrox_02.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,300..900;1,400..700&family=Sofia+Sans+Semi+Condensed:wght@600..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<link rel="preload" as="image" href="assets/img/1_Hyrox_02.jpg">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<!-- Carrega a unidade. index.html?u=outra-unidade troca de academia.
+     document.write é de propósito: é síncrono e funciona direto do disco. -->
+<script>
+  (function () {
+    var u = new URLSearchParams(location.search).get('u') || 'lifefit-hyrox';
+    u = u.replace(/[^a-z0-9_-]/gi, '');
+    document.write('<script src="assets/config/' + u + '.js"><\/script>');
+  })();
+</script>
+</head>
+
+<body>
+
+<div class="scrollbar-top" aria-hidden="true"></div>
+
+<!-- urgência ---------------------------------------------------------------- -->
+<div class="topbar">
+  <div class="wrap">
+    <span class="only-lg" data-c="t.novo">Novo em Campinas</span>
+    <span class="sep only-lg" aria-hidden="true"></span>
+    <span>Encerra em <b data-timer-compact>00d 00h 00m</b></span>
+    <span class="sep" aria-hidden="true"></span>
+    <span><b data-c="t.restam">37</b> vagas restantes</span>
+  </div>
+</div>
+
+<!-- nav ---------------------------------------------------------------------- -->
+<div id="nav-sentinel" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#topo" class="brand">
+      <span data-c="marca.nome">LifeFit</span>
+      <span class="tag" data-c="marca.produto">Hyrox Studio</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#oque">O que é</a>
+      <a href="#estacoes">Estações</a>
+      <a href="#niveis">Níveis</a>
+      <a href="#oferta">Oferta</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <a href="#cadastro" class="btn btn-sm">Garantir vaga</a>
+  </div>
+</header>
+
+<main id="topo">
+
+<!-- hero ---------------------------------------------------------------------- -->
+<section class="hero rv" id="hero">
+  <div class="hero-bg">
+    <img class="graded" data-c-src="hero.imagem" src="assets/img/1_Hyrox_02.jpg" alt="" fetchpriority="high">
+  </div>
+
+  <div class="wrap">
+    <p class="eyebrow" data-c="t.novo">Novo em Campinas</p>
+    <h1 data-c-lines="hero.titulo">Chegou o Hyrox</h1>
+    <p class="lead" data-c="hero.sub">O primeiro estúdio Hyrox completo da cidade abre em janeiro.</p>
+
+    <div class="hero-cta">
+      <a href="#cadastro" class="btn">Garantir vaga</a>
+      <a href="#oque" class="btn btn-ghost">O que é Hyrox</a>
+    </div>
+
+    <div class="hero-rule">
+      <div>
+        <p class="timer-label">A oferta Fundador encerra em</p>
+        <div class="timer-grid" data-timer role="timer">
+          <span class="tcell"><b data-t="d">00</b><i>d</i></span>
+          <span class="tcell"><b data-t="h">00</b><i>h</i></span>
+          <span class="tcell"><b data-t="m">00</b><i>m</i></span>
+          <span class="tcell"><b data-t="s">00</b><i>s</i></span>
+        </div>
+      </div>
+
+      <div class="vagas">
+        <div class="vagas-top">
+          <b><span data-c="oferta.vagasPreenchidas">63</span> de <span data-c="oferta.vagasTotal">100</span></b>
+          <span>vagas de Fundador preenchidas</span>
+        </div>
+        <div class="track"><i data-track></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- marquee -------------------------------------------------------------------- -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" data-marquee></div>
+</div>
+
+<!-- números --------------------------------------------------------------------- -->
+<section class="sec band">
+  <div class="wrap">
+    <div class="band-item rv"><b><span data-count="8">0</span><u>km</u></b><p>de corrida, divididos em oito trechos de 1 km</p></div>
+    <div class="band-item rv rv-d1"><b><span data-count="8">0</span></b><p>estações de força, sempre na mesma ordem</p></div>
+    <div class="band-item rv rv-d2"><b><span data-count="1">0</span></b><p>prova idêntica no mundo inteiro, então seu tempo dá para comparar</p></div>
+  </div>
+</section>
+
+<!-- o que é ---------------------------------------------------------------------- -->
+<section class="sec oque" id="oque" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="rv" data-mask data-c="oque.titulo">Não é crossfit</h2>
+    <div class="oque-body rv rv-d1" data-list="oque.corpo"></div>
+  </div>
+  <div class="wrap bleed rv">
+    <div class="bleed-inner">
+      <img class="graded" data-c-src="oque.imagem" data-c-alt="oque.imagemAlt"
+           src="assets/img/HTC_Munich.jpg" alt="" loading="lazy" width="1920" height="1080">
+    </div>
+  </div>
+</section>
+
+<!-- estações ----------------------------------------------------------------------- -->
+<section class="sec" id="estacoes" style="padding-top:0">
+  <div class="wrap">
+    <div class="est-head">
+      <h2 class="rv" data-mask>Oito estações, no padrão da prova</h2>
+      <p class="rv rv-d1">Trenó com o atrito certo, wall ball na altura certa, sandbag no peso certo. Parece detalhe até o dia em que você compete.</p>
+    </div>
+    <p class="rail-hint rv rv-d1" aria-hidden="true">Arraste para ver todas</p>
+  </div>
+  <div class="wrap"><div class="rail rv rv-d2" data-rail role="list"></div></div>
+</section>
+
+<!-- níveis -------------------------------------------------------------------------- -->
+<section class="sec niveis" id="niveis" style="padding-top:0">
+  <div class="wrap" data-niveis></div>
+</section>
+
+<!-- diferenciais --------------------------------------------------------------------- -->
+<section class="sec">
+  <div class="wrap">
+    <h2 class="rv" data-mask style="font-size:var(--fs-h2);max-width:16ch">Por que aqui, e não na próxima que anunciar</h2>
+    <div class="bento rv rv-d1" style="margin-top:3rem" data-bento></div>
+  </div>
+</section>
+
+<!-- oferta ---------------------------------------------------------------------------- -->
+<section class="sec oferta" id="oferta">
+  <div class="wrap">
+    <div class="oferta-card rv">
+      <div class="oferta-main">
+        <p class="eyebrow">Oferta Fundador</p>
+        <h2>Uma assinatura só. Travada pra sempre.</h2>
+
+        <div class="preco">
+          <span class="preco-main">
+            <span class="cur">R$</span>
+            <span class="val" data-c="oferta.precoFundador">309</span>
+          </span>
+          <span class="preco-side">
+            <span class="per">por mês</span>
+            <span class="old">R$ <span data-c="oferta.precoCheio">379</span></span>
+          </span>
+        </div>
+        <p class="preco-note"><i class="ph ph-trend-down" aria-hidden="true"></i><span>Economia de R$&nbsp;<span data-c="oferta.economiaAno">840</span> no primeiro ano</span></p>
+
+        <div class="vagas">
+          <div class="vagas-top">
+            <b><span data-c="oferta.vagasPreenchidas">63</span> de <span data-c="oferta.vagasTotal">100</span></b>
+            <span>restam <span data-c="t.restam">37</span></span>
+          </div>
+          <div class="track"><i data-track></i></div>
+        </div>
+
+        <a href="#cadastro" class="btn">Garantir vaga</a>
+        <p class="oferta-fine">Você não paga nada hoje. Primeira cobrança na abertura, em <span data-c="oferta.mesAbertura">janeiro</span>.</p>
+      </div>
+
+      <div class="oferta-side">
+        <span class="eyebrow">Está tudo incluso</span>
+        <div class="inclui" data-inclui></div>
+      </div>
+    </div>
+
+    <p class="prazo rv rv-d1">
+      Encerra em <b data-c="t.dataLonga">15/12 às 23h59</b>, ou na vaga
+      <b data-c="oferta.vagasTotal">100</b>. O que acontecer primeiro.
+    </p>
+  </div>
+</section>
+
+<!-- depois ------------------------------------------------------------------------------ -->
+<section class="sec depois">
+  <div class="wrap">
+    <h2 class="rv" data-mask>Quando acabar, não fica pior. Deixa de existir</h2>
+    <div class="depois-grid" data-depois></div>
+  </div>
+</section>
+
+<!-- faq ---------------------------------------------------------------------------------- -->
+<section class="sec faq" id="faq">
+  <div class="wrap">
+    <h2 class="rv" data-mask>Dúvidas que aparecem antes de começar</h2>
+    <div class="faq-list rv rv-d1" data-faq></div>
+  </div>
+</section>
+
+<!-- cadastro -------------------------------------------------------------------------------- -->
+<section class="sec close-sec" id="cadastro">
+  <div class="close-bg">
+    <img class="graded" data-c-src="fechamento.imagem" src="assets/img/CENTRxHYROX2.jpg" alt="" loading="lazy">
+  </div>
+  <div class="wrap">
+    <h2 class="rv" data-mask data-c="fechamento.titulo">Em 15/12 essa página vira outra coisa</h2>
+    <p class="lead rv rv-d1" data-c="fechamento.corpo">O contador zera e as vagas fecham.</p>
+
+    <div class="form-card rv rv-d2" id="formCard">
+      <div class="form-body">
+        <h3 data-c="form.titulo">Reserve sua vaga de Fundador</h3>
+        <p class="sub"><span data-c="form.sub">Menos de um minuto, sem cartão.</span> Restam <b data-c="t.restam">37</b> vagas.</p>
+
+        <form id="form" novalidate>
+          <div class="field" data-field="nome">
+            <label for="f-nome">Seu nome</label>
+            <input id="f-nome" name="nome" type="text" autocomplete="name" placeholder="Como podemos te chamar">
+            <span class="err">Escreve seu nome pra gente saber quem você é.</span>
+          </div>
+
+          <div class="field" data-field="tel">
+            <label for="f-tel">WhatsApp</label>
+            <input id="f-tel" name="tel" type="tel" inputmode="numeric" autocomplete="tel" placeholder="(19) 99999-9999">
+            <span class="help">É por aqui que o coach te chama. Sem spam, prometido.</span>
+            <span class="err">Precisa de um número com DDD, tipo (19) 99999-9999.</span>
+          </div>
+
+          <div class="field" data-field="email">
+            <label for="f-email">E-mail</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" placeholder="voce@email.com">
+            <span class="err">Esse e-mail parece incompleto.</span>
+          </div>
+
+          <div class="field">
+            <label>Seu ponto de partida</label>
+            <div class="choice">
+              <input type="radio" id="n1" name="nivel" value="Nunca fiz Hyrox" checked>
+              <label for="n1">Nunca fiz Hyrox</label>
+              <input type="radio" id="n2" name="nivel" value="Já treino pra competir">
+              <label for="n2">Já treino pra competir</label>
+            </div>
+          </div>
+
+          <button class="btn" type="submit" id="submit">Garantir vaga</button>
+          <p class="legal">Ao cadastrar você concorda em receber contato da <span data-c="marca.nome">LifeFit</span> sobre o lançamento. Seus dados não vão para ninguém.</p>
+        </form>
+      </div>
+
+      <div class="form-done" id="done">
+        <div class="big">nº <span id="doneNum">64</span></div>
+        <h3>Vaga reservada</h3>
+        <p>Sua condição de Fundador está travada. O coach te chama no WhatsApp para montar sua trilha e escolher seu horário antes da abertura.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><span data-c="marca.nome">LifeFit</span> <span data-c="marca.produto">Hyrox Studio</span>. <span data-c="marca.endereco">Av. Exemplo, 1200</span>, <span data-c="marca.cidade">Campinas</span>.</p>
+    <div class="foot-links">
+      <a data-c-href="t.whatsappUrl" href="#">WhatsApp</a>
+      <a data-c-href="t.instagramUrl" href="#">Instagram</a>
+    </div>
+  </div>
+</footer>
+
+<div class="dock">
+  <div class="dock-info">
+    <b data-timer-compact>00d 00h 00m</b>
+    <span><span data-c="t.restam">37</span> vagas restantes</span>
+  </div>
+  <a href="#cadastro" class="btn btn-sm">Garantir vaga</a>
+</div>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

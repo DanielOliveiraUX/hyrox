@@ -1,0 +1,10 @@
+# arquivo de teste de responsividade, não faz parte da página
+__preview.html
+
+# imagens de referência que a página não usa.
+# são de marca registrada e ficam só no computador.
+assets/img/*
+!assets/img/1_Hyrox_02.jpg
+!assets/img/CENTRxHYROX2.jpg
+!assets/img/HTC_Munich.jpg
+!assets/img/hyrox_landingpage_mobile_8.jpg
